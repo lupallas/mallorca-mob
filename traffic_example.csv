@@ -1,0 +1,17 @@
+﻿tramo_via,sentido,hora_franja,vehiculos_hora,ocupacion_media,tiempo_medio_min,km_tramo
+Ma-20 Vía de Cintura (PK 3 al 9),Palma Norte - Andratx,07:30-08:30,5400,1.15,38,6.2
+Ma-20 Vía de Cintura (PK 3 al 9),Andratx - Palma Norte,07:30-08:30,5850,1.12,44,6.2
+Ma-13 Autopista Inca - Palma,Palma (Acceso Vía Cintura),07:30-08:30,4200,1.18,35,12.0
+Ma-19 Autopista Llucmajor - Palma,Palma (Acceso Son Sant Joan),07:30-08:30,4600,1.14,32,10.5
+Ma-1 Autovía Ponent (Calvià/Andratx),Palma (Acceso Génova),07:30-08:30,3900,1.10,36,9.8
+Ma-20 Vía de Cintura (PK 3 al 9),Palma Norte - Andratx,08:30-09:30,4900,1.16,32,6.2
+Ma-20 Vía de Cintura (PK 3 al 9),Andratx - Palma Norte,08:30-09:30,5300,1.13,39,6.2
+Ma-13 Autopista Inca - Palma,Palma (Acceso Vía Cintura),08:30-09:30,3800,1.19,28,12.0
+Ma-19 Autopista Llucmajor - Palma,Palma (Acceso Son Sant Joan),08:30-09:30,4100,1.15,26,10.5
+Ma-1 Autovía Ponent (Calvià/Andratx),Palma (Acceso Génova),08:30-09:30,3500,1.12,30,9.8
+Ma-20 Vía de Cintura (PK 3 al 9),Palma Norte - Andratx,13:30-14:30,4100,1.20,24,6.2
+Ma-20 Vía de Cintura (PK 3 al 9),Andratx - Palma Norte,13:30-14:30,4300,1.18,25,6.2
+Ma-20 Vía de Cintura (PK 3 al 9),Palma Norte - Andratx,17:30-18:30,5200,1.14,40,6.2
+Ma-20 Vía de Cintura (PK 3 al 9),Andratx - Palma Norte,17:30-18:30,5600,1.13,42,6.2
+Ma-13 Autopista Inca - Palma,Inca (Salida Palma),17:30-18:30,4300,1.17,34,12.0
+Ma-19 Autopista Llucmajor - Palma,Llucmajor (Salida Palma),17:30-18:30,4500,1.15,31,10.5

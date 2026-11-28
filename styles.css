@@ -130,7 +130,7 @@ body {
 .io-nav-menu {
   display: flex;
   align-items: center;
-  gap: 1.75rem;
+  gap: 1.5rem;
 }
 
 .io-nav-link {
@@ -222,7 +222,6 @@ body {
   box-shadow: 6px 6px 0 var(--io-dark);
 }
 
-/* Perspective Grid Floor Background Effect */
 .io-hero-card::before {
   content: "";
   position: absolute;
@@ -294,7 +293,6 @@ body {
   gap: 1rem;
 }
 
-/* Retro-tech 3D Brackets Graphic */
 .io-hero-visual {
   position: absolute;
   right: 3rem;
@@ -316,7 +314,7 @@ body {
 }
 
 /* ==========================================================================
-   Dual Promo Cards (Reference Inspired)
+   Dual Promo Cards
    ========================================================================== */
 .io-dual-grid {
   display: grid;
@@ -380,7 +378,6 @@ body {
   color: rgba(255, 255, 255, 0.92);
 }
 
-/* Geometric visual widgets inside dual cards */
 .io-graphic-pills {
   position: absolute;
   right: 1.5rem;
@@ -428,11 +425,11 @@ body {
 }
 
 /* ==========================================================================
-   Before & After Visual Comparison Section (Ma-20 Vía de Cintura)
+   Before & After Visual Comparison Section
    ========================================================================== */
 .section-header-center {
   text-align: center;
-  max-width: 720px;
+  max-width: 760px;
   margin: 3.5rem auto 2rem auto;
 }
 
@@ -462,7 +459,6 @@ body {
   color: var(--text-secondary);
 }
 
-/* Comparison Container */
 .ba-comparison-wrapper {
   background: #FFFFFF;
   border: 2px solid var(--io-border-bold);
@@ -472,7 +468,6 @@ body {
   margin-bottom: 3.5rem;
 }
 
-/* Quick toggle bar */
 .ba-toggle-bar {
   display: flex;
   align-items: center;
@@ -518,7 +513,6 @@ body {
   font-weight: 600;
 }
 
-/* Interactive Image Slider Stage */
 .ba-stage {
   position: relative;
   width: 100%;
@@ -558,13 +552,11 @@ body {
   top: 0;
   left: 0;
   height: 100%;
-  /* Match the full width of the container so images align precisely */
   width: 100%;
   max-width: none;
   object-fit: cover;
 }
 
-/* Draggable divider handle */
 .ba-handle {
   position: absolute;
   top: 50%;
@@ -586,7 +578,6 @@ body {
   pointer-events: none;
 }
 
-/* Floating overlay status badges */
 .ba-badge {
   position: absolute;
   top: 1.25rem;
@@ -614,7 +605,6 @@ body {
   color: #ffffff;
 }
 
-/* Side by Side Key Metrics Bar */
 .ba-metrics-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -671,7 +661,206 @@ body {
 }
 
 /* ==========================================================================
-   Google I/O 6-Card Category Grid (Reference Inspired)
+   SECCIÓN VÍDEO DEMOSTRACIÓN (Video Player Mockup)
+   ========================================================================== */
+.io-video-wrapper {
+  background-color: #FFFFFF;
+  border: 2px solid var(--io-border-bold);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: 6px 6px 0 var(--io-dark);
+  margin-bottom: 4rem;
+}
+
+.io-video-frame {
+  background-color: #000000;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--io-border-bold);
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  margin-bottom: 1.75rem;
+}
+
+.io-video-topbar {
+  background-color: #1E1F22;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #333;
+}
+
+.video-window-dots {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.video-window-dots .dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot.red { background-color: #EA4335; }
+.dot.yellow { background-color: #FBBC04; }
+.dot.green { background-color: #34A853; }
+
+.video-title-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: #E8EAED;
+  font-weight: 700;
+}
+
+.live-rec-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #EA4335;
+  box-shadow: 0 0 6px #EA4335;
+}
+
+.video-quality-tag {
+  font-size: 0.75rem;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+}
+
+.io-video-screen {
+  position: relative;
+  width: 100%;
+  background-color: #0A0A0B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 520px;
+  overflow: hidden;
+}
+
+.io-video-media {
+  max-width: 100%;
+  max-height: 520px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.io-video-controls {
+  background-color: #18191B;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: #fff;
+  border-top: 1px solid #2B2C2F;
+}
+
+.video-control-btn {
+  background: var(--io-blue);
+  color: #fff;
+  border: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.video-control-btn:hover {
+  transform: scale(1.08);
+}
+
+.video-progress-container {
+  flex: 1;
+}
+
+.video-progress-bar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+}
+
+.video-progress-fill {
+  width: 65%;
+  height: 100%;
+  background: var(--io-blue);
+  border-radius: 3px;
+}
+
+.video-time {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #BDC1C6;
+  white-space: nowrap;
+}
+
+.video-actions-right {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.78rem;
+  color: #BDC1C6;
+  font-weight: 600;
+}
+
+.video-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .video-steps-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.video-step-card {
+  background-color: var(--io-bg-subtle);
+  border: 1.5px solid var(--io-border-bold);
+  border-radius: var(--radius-sm);
+  padding: 1.25rem;
+}
+
+.step-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  background: var(--io-dark);
+  color: #fff;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 0.5rem;
+}
+
+.video-step-card h4 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 0.35rem;
+  color: var(--text-main);
+}
+
+.video-step-card p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   Google I/O 6-Card Category Grid
    ========================================================================== */
 .io-cards-grid {
   display: grid;
@@ -785,7 +974,7 @@ body {
 }
 
 /* ==========================================================================
-   Interactive Simulator Section (Google Developer Lab Sandbox)
+   Calculadora de Ahorro Interactiva
    ========================================================================== */
 .simulator-wrapper {
   background-color: #FFFFFF;
@@ -990,20 +1179,31 @@ body {
   color: var(--text-main);
 }
 
+.code-box-container {
+  background: #FFFFFF;
+  border: 2px solid var(--io-border-bold);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: 6px 6px 0 var(--io-dark);
+  margin-bottom: 4rem;
+}
+
 .code-box {
   background-color: var(--io-dark);
   color: #E8EAED;
   padding: 1.5rem;
   border-radius: var(--radius-md);
   font-family: Consolas, Monaco, "Courier New", monospace;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   overflow-x: auto;
   border: 2px solid var(--io-dark);
-  line-height: 1.6;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  word-break: break-word;
 }
 
 /* ==========================================================================
-   Footer (Google I/O Dark Footer)
+   Footer
    ========================================================================== */
 .io-footer {
   background-color: #111214;
